@@ -41,9 +41,6 @@ I'm a Solutions & DevOps engineer in Toronto. My day job is keeping infrastructu
 
 - ⭐ Starred [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) <sub>· Dec 2</sub>
 - ⭐ Starred [**SnailSploit/Claude-Red**](https://github.com/SnailSploit/Claude-Red) <sub>· Nov 18</sub>
-- ⭐ Starred [**rawfilejson/awesome-osint-arsenal**](https://github.com/rawfilejson/awesome-osint-arsenal) <sub>· Nov 13</sub>
-- ⭐ Starred [**farhanashrafdev/90DaysOfCyberSecurity**](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) <sub>· Nov 13</sub>
-- ⭐ Starred [**CRTnoise/sirr**](https://github.com/CRTnoise/sirr) <sub>· Nov 13</sub>
 
 <p align="center">
   <picture>
