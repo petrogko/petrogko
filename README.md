@@ -40,7 +40,6 @@ I'm a Solutions & DevOps engineer in Toronto. My day job is keeping infrastructu
 **Recent activity**
 
 - ⭐ Starred [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) <sub>· Dec 2</sub>
-- ⭐ Starred [**SnailSploit/Claude-Red**](https://github.com/SnailSploit/Claude-Red) <sub>· Nov 18</sub>
 
 <p align="center">
   <picture>
