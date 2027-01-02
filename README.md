@@ -39,7 +39,7 @@ I'm a Solutions & DevOps engineer in Toronto. My day job is keeping infrastructu
 
 **Recent activity**
 
-- ⭐ Starred [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) <sub>· Dec 2</sub>
+_Quiet lately. See what I'm building at [petrogko.com](https://petrogko.com)._
 
 <p align="center">
   <picture>
